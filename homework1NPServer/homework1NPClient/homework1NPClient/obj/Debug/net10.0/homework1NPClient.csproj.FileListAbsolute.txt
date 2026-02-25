@@ -1,0 +1,14 @@
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/bin/Debug/net10.0/homework1NPClient
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/bin/Debug/net10.0/homework1NPClient.deps.json
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/bin/Debug/net10.0/homework1NPClient.runtimeconfig.json
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/bin/Debug/net10.0/homework1NPClient.dll
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/bin/Debug/net10.0/homework1NPClient.pdb
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/homework1NPClient.GeneratedMSBuildEditorConfig.editorconfig
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/homework1NPClient.AssemblyInfoInputs.cache
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/homework1NPClient.AssemblyInfo.cs
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/homework1NPClient.csproj.CoreCompileInputs.cache
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/homework1NPClient.dll
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/refint/homework1NPClient.dll
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/homework1NPClient.pdb
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/homework1NPClient.genruntimeconfig.cache
+/Users/valery/Desktop/С#/lesson1NP/homework1NPServer/homework1NPClient/homework1NPClient/obj/Debug/net10.0/ref/homework1NPClient.dll
